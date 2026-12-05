@@ -1,5 +1,7 @@
 EduGate v1.0
 
+TO-DO #start
+
 1. [Паспорт проєкту](EduGate_service_passport_praktychna_1_v2.docx)
 
 2. [Mockup інтерфейсу](EduGate_Interface_Mockup.png)
@@ -17,6 +19,8 @@ EduGate v1.0
 [03_Activity](Diagram_03_Activity_EduGate.jpg)
 
 [04_Components](Diagram_04_Components_EduGate.jpg)
+
+TO-DO #end
 
 ## 6. Архітектура системи
 
@@ -84,5 +88,9 @@ GitHub-репозиторій EduGate містить документацію, �
 - `README.md` — загальна інформація про проєкт.
 - `CONTRIBUTING.md` — правила командної роботи з Git та GitHub.
 - `PROJECT_STATUS.md` — актуальний стан проєкту.
-- Документація продукту — паспорт, глосарій, сценарії використання та тест-кейси.
-- Архітектурні діаграми — моделі системи, створені під час лабораторної роботи №3.
+- [Паспорт продукту](EduGate_service_passport_praktychna_1_v2.docx) — паспорт проєкту.
+- [Інтерфейс](EduGate_Interface_Mockup.png) — мокапи інтерфейсу.
+- [Словник](EduGate_glossary_praktychna_1_v2.docx) — глосарій проєкту.
+- [Вимоги](IPZ_LR2_KT-IPZ_1_EduGate_requirements_and_intreviews.odt) - збір вимог по продукту.
+- [Архітектура](LR3_System_architect_and_modeling_EduGate.docx) - архітектурні рішення.
+- Архітектурні діаграми — моделі системи: [Context](Diagram_01_Context_EduGate.jpg), [Use_case](Diagram_02_Use_Case_EduGate.jpg), [Activity](Diagram_03_Activity_EduGate.jpg), [Components](Diagram_04_Components_EduGate.jpg)
